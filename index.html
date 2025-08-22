@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Audit Tool - Security & Performance Analysis</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-shield-alt"></i>
+                <span>AuditPro</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="gradient-text">Website Audit Tool</span>
+                    <br>Security & Performance Analysis
+                </h1>
+                <p class="hero-description">
+                    Comprehensive digital health check for your website. Identify security vulnerabilities, 
+                    performance bottlenecks, SEO issues, and accessibility compliance in one powerful platform.
+                </p>
+                <div class="hero-actions">
+                    <button class="cta-btn primary" id="start-audit-btn">
+                        <i class="fas fa-rocket"></i>
+                        Start Free Audit
+                    </button>
+                    
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-cards">
+                    <div class="card security-card">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Security</span>
+                    </div>
+                    <div class="card performance-card">
+                        <i class="fas fa-tachometer-alt"></i>
+                        <span>Performance</span>
+                    </div>
+                    <div class="card seo-card">
+                        <i class="fas fa-search"></i>
+                        <span>SEO</span>
+                    </div>
+                    <div class="card accessibility-card">
+                        <i class="fas fa-universal-access"></i>
+                        <span>Accessibility</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Audit Form Section -->
+    <section class="audit-form-section">
+        <div class="container">
+            <div class="audit-form-container">
+                <h2>Website Security & Performance Audit</h2>
+                <p>Enter your website URL to get a comprehensive analysis report</p>
+                
+                <form id="audit-form" class="audit-form">
+                    <div class="input-group">
+                        <div class="url-input-wrapper">
+                            <i class="fas fa-globe"></i>
+                            <input type="url" id="website-url" placeholder="https://example.com" required>
+                        </div>
+                        <button type="submit" class="audit-btn">
+                            <i class="fas fa-search"></i>
+                            Run Audit
+                        </button>
+                    </div>
+                    
+                    <div class="audit-options">
+                        <label class="checkbox-item">
+                            <input type="checkbox" id="security-check" checked>
+                            <span class="checkmark"></span>
+                            Security Analysis
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox" id="performance-check" checked>
+                            <span class="checkmark"></span>
+                            Performance Metrics
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox" id="seo-check" checked>
+                            <span class="checkmark"></span>
+                            SEO Analysis
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox" id="accessibility-check" checked>
+                            <span class="checkmark"></span>
+                            Accessibility Check
+                        </label>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">Advanced Features</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-lighthouse"></i>
+                    </div>
+                    <h3>Lighthouse Integration</h3>
+                    <p>Advanced performance metrics powered by Google Lighthouse for comprehensive website analysis.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-file-pdf"></i>
+                    </div>
+                    <h3>PDF Reports</h3>
+                    <p>Generate detailed PDF reports with actionable insights and recommendations for stakeholders.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Scheduled Audits</h3>
+                    <p>Set up automated monitoring with scheduled audits and real-time notifications.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Team Collaboration</h3>
+                    <p>Work together with your team, share reports, and track progress on website improvements.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-lock"></i>
+                    </div>
+                    <h3>API Security</h3>
+                    <p>Enterprise-grade security with rate limiting, authentication, and secure API endpoints.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>Audit History</h3>
+                    <p>Store and analyze audit history to track improvements and identify trends over time.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section (Hidden by default) -->
+    <section id="results" class="results-section" style="display: none;">
+        <div class="container">
+            <div class="results-header">
+                <h2>Audit Results</h2>
+                <div class="results-actions">
+                    <button class="btn secondary" id="download-pdf">
+                        <i class="fas fa-download"></i>
+                        Download PDF
+                    </button>
+                    <button class="btn secondary" id="share-results">
+                        <i class="fas fa-share"></i>
+                        Share Results
+                    </button>
+                </div>
+            </div>
+            
+            <div class="results-grid">
+                <div class="result-card security">
+                    <div class="result-header">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>Security Analysis</h3>
+                        <span class="score" id="security-score">--</span>
+                    </div>
+                    <div class="result-content" id="security-content">
+                        <div class="loading">Analyzing security...</div>
+                    </div>
+                </div>
+                
+                <div class="result-card performance">
+                    <div class="result-header">
+                        <i class="fas fa-tachometer-alt"></i>
+                        <h3>Performance</h3>
+                        <span class="score" id="performance-score">--</span>
+                    </div>
+                    <div class="result-content" id="performance-content">
+                        <div class="loading">Analyzing performance...</div>
+                    </div>
+                </div>
+                
+                <div class="result-card seo">
+                    <div class="result-header">
+                        <i class="fas fa-search"></i>
+                        <h3>SEO Analysis</h3>
+                        <span class="score" id="seo-score">--</span>
+                    </div>
+                    <div class="result-content" id="seo-content">
+                        <div class="loading">Analyzing SEO...</div>
+                    </div>
+                </div>
+                
+                <div class="result-card accessibility">
+                    <div class="result-header">
+                        <i class="fas fa-universal-access"></i>
+                        <h3>Accessibility</h3>
+                        <span class="score" id="accessibility-score">--</span>
+                    </div>
+                    <div class="result-content" id="accessibility-content">
+                        <div class="loading">Analyzing accessibility...</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Loading Overlay -->
+    <div id="loading-overlay" class="loading-overlay" style="display: none;">
+        <div class="loading-content">
+            <div class="spinner"></div>
+            <h3>Running Website Audit...</h3>
+            <p>This may take a few minutes depending on your website size</p>
+            <div class="progress-bar">
+                <div class="progress-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>AuditPro</h3>
+                    <p>Professional website auditing platform for security, performance, and SEO analysis.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Features</h4>
+                    <ul>
+                        <li><a href="#">Security Analysis</a></li>
+                        <li><a href="#">Performance Metrics</a></li>
+                        <li><a href="#">SEO Optimization</a></li>
+                        <li><a href="#">Accessibility Check</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 AuditPro. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
